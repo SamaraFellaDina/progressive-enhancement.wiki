@@ -19,3 +19,8 @@ In deze opdracht ga ik kijken naar hoe ik Progressive enhancement toepas op mijn
 * File upload met preview
 * Tabbladen
 
+# DOD
+- [ ] Je hebt minstens drie interactie componenten uitgewerkt en gedocumenteerd
+- [ ] De breakdownschetsen zijn opgenomen in je wiki
+- [ ] Bij elke schets staat een korte uitleg van de code
+- [ ] Je werk is te bekijken via GitHub Pages
