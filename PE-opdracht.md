@@ -24,12 +24,11 @@ Hier moet je een dropdown menu maken waarin informatie zit verstopt.
 
 ![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/e3f35872-287b-41e2-b980-6c465e487fe7)
 
-### 🔎Analyse
 
-#### 1. Beschrijf in eigen woorden wat dit component is
+### 1. Beschrijf in eigen woorden wat dit component is
 Wat de _core functionaliteit_ is. Gebruik de demo video om een idee te krijgen. Met deze functionaliteit kan je door te klikken meer informatie te zien, in het voorbeeld wordt het gebruikt als FAQ. Je kan deze functionaliteit gebruiken om bijvoorbeeld vragen te weergeven en door te klikken meer informatie te zien erover. Dit kan fijn zijn om zo veel informatie te verbergen als het niet erg relevant is meteen. 
 
-##### Hoe zou de code van dit component in elkaar zitten? 
+#### Hoe zou de code van dit component in elkaar zitten? 
 Hoe maak je een dropdown met `html`? Wanneer je naar de code kijkt, zie je al een aantal dingen die worden verklapt. 
 
 * het `<detail>` attribute kan mee helpen bij het maken van een dropdown menu. In de code staat al een voorbeeld met de video die is meegegeven.
@@ -45,6 +44,9 @@ Hoe maak je een dropdown met `html`? Wanneer je naar de code kijkt, zie je al ee
 
 * `<details>`: Laat aan de `html` zien dat het over een dropdown menu gaat. 
 * `<summary>`: Laat zien dat het de titel is van het dropdownmenu.
+
+### 2. Schets het component en de interactie 
+
 
 ![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/0a17b958-3d91-4cf3-87c2-296e4efb9df2)
 
