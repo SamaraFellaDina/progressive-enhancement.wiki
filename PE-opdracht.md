@@ -45,10 +45,10 @@ Hoe maak je een dropdown met `html`? Wanneer je naar de code kijkt, zie je al ee
 * `<details>`: Laat aan de `html` zien dat het over een dropdown menu gaat. 
 * `<summary>`: Laat zien dat het de titel is van het dropdownmenu.
 
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/0a17b958-3d91-4cf3-87c2-296e4efb9df2)
+
 ### 2. Schets het component en de interactie 
 
-
-![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/0a17b958-3d91-4cf3-87c2-296e4efb9df2)
 
 
 ## Carrousel
