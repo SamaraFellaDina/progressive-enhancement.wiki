@@ -8,7 +8,7 @@ In deze opdracht ga ik kijken naar hoe ik Progressive enhancement toepas op mijn
 1. Daarna voeg je CSS toe voor feedback voor de gebruiker en om de huisstijl toe te passen, de presentation layer.
 1. Tot slot voeg je met CSS en JS extra enhancements toe om de User Experience te verbeteren.
 
-## Welke compomenten ga ik met deze aanpak maken?
+## Welke compomenten kan je maken?
 
 * Veelgestelde vragen
 * Switch control
