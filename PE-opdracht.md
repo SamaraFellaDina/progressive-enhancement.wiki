@@ -52,6 +52,19 @@ Hoe maak je een dropdown met `html`? Wanneer je naar de code kijkt, zie je al ee
 ### 3. Laag 1: Onderzoek welke HTML je voor de core functionaliteit nodig hebt
 Maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse).
 ### 4. Test deze HTML versie op verschillende browsers en devices.
+Ik had gekeken naar het `<detail>` element, hierbij stond dat het door een aantal browsers niet wordt ondersteunt
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/b1ac053b-94b5-40ff-8390-2e98abb2846a)
+
+Ik ging dus kijken via Browserstack wat er zou gebeuren met de code. Hier kan je nog een duidelijke tekst zien met alle inhoud erin.
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/0ded403c-f0bb-4511-b484-0de1745f001b)
+
+
+
+
+
+
 ## Carrousel
 
 
