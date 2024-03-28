@@ -67,7 +67,7 @@ Ik ging dus kijken via Browserstack wat er zou gebeuren met de code. Hier kan je
 ![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/0ded403c-f0bb-4511-b484-0de1745f001b)
 
 
-
+### 5. Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en `@supports`.
 
 
 
