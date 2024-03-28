@@ -49,7 +49,11 @@ Hoe maak je een dropdown met `html`? Wanneer je naar de code kijkt, zie je al ee
 
 ### 2. Schets het component en de interactie 
 
-
-
+### 3. Laag 1: Onderzoek welke HTML je voor de core functionaliteit nodig hebt
+Maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse).
+### 4. Test deze HTML versie op verschillende browsers en devices.
 ## Carrousel
+
+
+
 ## File upload met preview
