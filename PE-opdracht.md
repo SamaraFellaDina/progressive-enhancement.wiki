@@ -49,8 +49,14 @@ Hoe maak je een dropdown met `html`? Wanneer je naar de code kijkt, zie je al ee
 
 ### 2. Schets het component en de interactie 
 
+![Untitled_Artwork 1 2024-03-28 09_57_13](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/87f09e81-e46d-45b2-a34e-2f9237495ca5)
+
 ### 3. Laag 1: Onderzoek welke HTML je voor de core functionaliteit nodig hebt
 Maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse).
+
+![Untitled_Artwork 2024-03-28 09_59_58](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/83cd44db-3576-407b-aef5-fe922b2e2a0a)
+
+
 ### 4. Test deze HTML versie op verschillende browsers en devices.
 Ik had gekeken naar het `<detail>` element, hierbij stond dat het door een aantal browsers niet wordt ondersteunt
 
