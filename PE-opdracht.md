@@ -77,8 +77,9 @@ Ik ging dus kijken via Browserstack wat er zou gebeuren met de code. Hier kan je
 
 ## Carrousel
 ### 1. Beschrijf in eigen woorden wat dit component is
+Dit compoment is bedoelt om op een speelse manier informatie te communiceren met de gebruiker d.m.v slides. Dit kan worden gebruikt om recensies, beoordelingen of bepaalde punten door te geven.
 
-
+### 2. Schets het component en de interactie 
 
 
 ## File upload met preview
