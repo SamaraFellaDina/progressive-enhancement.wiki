@@ -81,5 +81,12 @@ Dit compoment is bedoelt om op een speelse manier informatie te communiceren met
 
 ### 2. Schets het component en de interactie 
 
+![Untitled_Artwork 2024-03-30 11_11_01](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/c28e4698-dd7c-43c4-a3fa-015ecffb32ef)
+
+### 3. Laag 1: Onderzoek welke HTML je voor de core functionaliteit nodig hebt
+Maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse).
+
+![Untitled_Artwork 1 2024-03-30 11_11_02](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/2c11b9a9-ad0d-491f-adb2-ee1c07387507)
+
 
 ## File upload met preview
