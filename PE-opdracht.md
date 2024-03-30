@@ -71,7 +71,15 @@ Ik ging dus kijken via Browserstack wat er zou gebeuren met de code. Hier kan je
 
 ![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/9e7cbf43-346c-4dc5-9f4d-4b4c709f1fd5)
 
-### Test deze “enhanced” versie op verschillende browsers en devices.
+### 6. Test deze “enhanced” versie op verschillende browsers en devices.
+
+#### 
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/4b198993-0707-4470-b985-276588f8c0d1)
+
+#### Windows 8, opera v16
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/56a47a6c-bffd-46b7-bf16-704a5b7f7fbf)
+
 
 
 
@@ -105,6 +113,18 @@ Het was beter om een `blockquote` te gebruiken ipv een `p`, dus heb ik gekeken o
 ![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/077735ad-1c32-4c35-b050-be65b73221bd)
 
 Hier kan je zien dat het over het algemeen gewoon goed werkt, alleen bij Opera zou het misschien raar werken, dus hoe zou dat eruit zien? Wanneer je de browser opent, laat hij de tekst gewoon zien. 
+
+
+#### testen op browsers
+Ik ga ook testen op verschillende browsers, om te kijken of de data duidelijk overkomt.
+
+##### Mac OS Safari
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/f05e8777-84c0-474e-be1d-e19b1e1e8c85)
+
+##### Windows 8, opera v16
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/96d351a0-8715-495e-a90d-6d6b10ee17cc)
 
 
 ### 5. Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en `@supports`.
