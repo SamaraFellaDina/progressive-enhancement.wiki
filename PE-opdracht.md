@@ -73,13 +73,12 @@ Ik ging dus kijken via Browserstack wat er zou gebeuren met de code. Hier kan je
 
 ### 6. Test deze “enhanced” versie op verschillende browsers en devices.
 
-#### 
-![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/4b198993-0707-4470-b985-276588f8c0d1)
-
 #### Windows 8, opera v16
 
 ![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/56a47a6c-bffd-46b7-bf16-704a5b7f7fbf)
 
+#### Wat valt er op?
+De kleuren die ik op `css` heb meegegeven worden niet gerefereerd, dus daarop moet nog een `fallback` komen.
 
 
 
