@@ -71,6 +71,7 @@ Ik ging dus kijken via Browserstack wat er zou gebeuren met de code. Hier kan je
 
 ![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/9e7cbf43-346c-4dc5-9f4d-4b4c709f1fd5)
 
+### Test deze “enhanced” versie op verschillende browsers en devices.
 
 
 
