@@ -91,7 +91,7 @@ Maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content
 ### 4. Test deze HTML versie op verschillende browsers en devices.
 Eens kijken of deze elementen in het algemeen goed worden ondersteund
 
-#### `<quote>`
+#### `<q>`
 
 Dit wordt niet overal ondersteund, dus wil ik gaan kijken wat er gebeurd als ik dit open in een browser
 
@@ -99,6 +99,12 @@ Dit wordt niet overal ondersteund, dus wil ik gaan kijken wat er gebeurd als ik 
 
 Ik verwacht dat dit nog steeds wordt weergeven als een tekst, maar dat gaan we even bekijken
 
+#### `<blockquote>`
+Het was beter om een `blockquote` te gebruiken ipv een `p`, dus heb ik gekeken of dit wellicht goed is voor browsers
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/077735ad-1c32-4c35-b050-be65b73221bd)
+
+Hier kan je zien dat het over het algemeen gewoon goed werkt, alleen bij Opera zou het misschien raar werken, dus hoe zou dat eruit zien?
 
 
 
