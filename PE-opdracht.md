@@ -104,7 +104,7 @@ Het was beter om een `blockquote` te gebruiken ipv een `p`, dus heb ik gekeken o
 
 ![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/077735ad-1c32-4c35-b050-be65b73221bd)
 
-Hier kan je zien dat het over het algemeen gewoon goed werkt, alleen bij Opera zou het misschien raar werken, dus hoe zou dat eruit zien?
+Hier kan je zien dat het over het algemeen gewoon goed werkt, alleen bij Opera zou het misschien raar werken, dus hoe zou dat eruit zien? Wanneer je de browser opent, laat hij de tekst gewoon zien. 
 
 
 
