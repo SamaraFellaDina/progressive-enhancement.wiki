@@ -91,4 +91,16 @@ Maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content
 ### 4. Test deze HTML versie op verschillende browsers en devices.
 Eens kijken of deze elementen in het algemeen goed worden ondersteund
 
+#### `<quote>`
+
+Dit wordt niet overal ondersteund, dus wil ik gaan kijken wat er gebeurd als ik dit open in een browser
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/291b7632-0fbd-4842-a949-f77f47f91248)
+
+Ik verwacht dat dit nog steeds wordt weergeven als een tekst, maar dat gaan we even bekijken
+
+
+
+
+
 ## File upload met preview
