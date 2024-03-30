@@ -69,6 +69,9 @@ Ik ging dus kijken via Browserstack wat er zou gebeuren met de code. Hier kan je
 
 ### 5. Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en `@supports`.
 
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/9e7cbf43-346c-4dc5-9f4d-4b4c709f1fd5)
+
+
 
 
 ## Carrousel
