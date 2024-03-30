@@ -107,6 +107,7 @@ Het was beter om een `blockquote` te gebruiken ipv een `p`, dus heb ik gekeken o
 Hier kan je zien dat het over het algemeen gewoon goed werkt, alleen bij Opera zou het misschien raar werken, dus hoe zou dat eruit zien? Wanneer je de browser opent, laat hij de tekst gewoon zien. 
 
 
+### 5. Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en `@supports`.
 
 
 ## File upload met preview
