@@ -76,6 +76,8 @@ Ik ging dus kijken via Browserstack wat er zou gebeuren met de code. Hier kan je
 
 
 ## Carrousel
+### 1. Beschrijf in eigen woorden wat dit component is
+
 
 
 
