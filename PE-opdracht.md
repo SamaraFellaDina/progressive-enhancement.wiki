@@ -88,5 +88,7 @@ Maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content
 
 ![Untitled_Artwork 1 2024-03-30 11_11_02](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/2c11b9a9-ad0d-491f-adb2-ee1c07387507)
 
+### 4. Test deze HTML versie op verschillende browsers en devices.
+Eens kijken of deze elementen in het algemeen goed worden ondersteund
 
 ## File upload met preview
