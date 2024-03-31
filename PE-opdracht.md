@@ -127,6 +127,25 @@ Ik ga ook testen op verschillende browsers, om te kijken of de data duidelijk ov
 
 
 ### 5. Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en `@supports`.
+Na het te hebben getest, viel me al op dat de kleuren niet altijd meekwamen. Dat heeft er mee te maken dat sommige browsers geen custom properties of HEX colors ondersteunen, dus heb ik hiervoor een fallback gemaakt
+
+```html
+.button button {
+justify-content: space-between;
+display: flex;	
+padding: .6em;
+font-size: 1em;	
+
+color: var(--green);
+color: green;
+color: #66E5BF;
+
+background-color: darkblue;
+background-color: #050542;
+background-color: var(--blue);
+```
+
+### 6. Test deze “enhanced” versie op verschillende browsers en devices.
 
 
 ## File upload met preview
