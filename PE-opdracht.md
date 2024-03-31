@@ -208,6 +208,15 @@ Maar ik kreeg ook vaak dit soort meldingen
 
 ### 6. Test deze “enhanced” versie op verschillende browsers en devices.
 
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/d141e1d5-ee00-45e8-a9b7-588b8ae66f1f)
+
+Bij andere browsers pakt die de data niet op 
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/eb2a20e1-d93b-4589-8261-f5dd6d47be3b)
+
+Maar de vormgeving ziet er prima uit, alleen pakt hij de button niet zo goed als ik had gedacht. 
+
+
 ### 7. Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, `@supports` en feature detection.
 Ik had de code gemaakt waarbij je de foto ziet wanneer je het importeerd
 
