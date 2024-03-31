@@ -145,6 +145,8 @@ background-color: #050542;
 background-color: var(--blue);
 ```
 
+Zo zorg je ervoor dat de kleuren wel simpelweg meekomen met de uiting, ondanks dat het des noods een beetje afwijkt van de huisstijl.
+
 ### 6. Test deze “enhanced” versie op verschillende browsers en devices.
 
 
