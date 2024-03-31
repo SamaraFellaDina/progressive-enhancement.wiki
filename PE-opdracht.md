@@ -139,8 +139,16 @@ Met dit compoment kan je dus foto's (of andere bestanden) uploaden voor een bepa
 
 ### 2. Schets het component en de interactie 
 
+![Untitled_Artwork 1 2024-03-31 09_42_44](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/3677c1df-69d2-4f95-98ed-f6c892e9c9ad)
 
 
+### 3. Laag 1: Onderzoek welke HTML je voor de core functionaliteit nodig hebt
+Maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content in de code die klaarstaat, MDN en CanIUse).
+
+![Untitled_Artwork 2024-03-31 09_42_44](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/fb7825f0-ae36-4e90-8294-dbec72fd32e6)
+
+
+### 4. Test deze HTML versie op verschillende browsers en devices.
 
 
 
