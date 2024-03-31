@@ -203,3 +203,52 @@ Maar ik kreeg ook vaak dit soort meldingen
 
 
 ### 5. Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en `@supports`.
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/d5e5f5a1-35ac-4e62-b3f4-5ef509107ba0)
+
+### 6. Test deze “enhanced” versie op verschillende browsers en devices.
+
+### 7. Laag 3 en verder: Voeg eventueel meer CSS & JS toe, aan de hand van MDN, CanIUse, `@supports` en feature detection.
+Ik had de code gemaakt waarbij je de foto ziet wanneer je het importeerd
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/7a56e58e-5a72-4374-9e70-833ae768aaa2)
+
+```js
+const fileInput = document.getElementById('file');
+const imageDisplay = document.getElementById('file-display');
+const imageDisplayShow = document.getElementById("file-display-show");
+const style = "url('')"; 
+
+// Set initial background image
+imageDisplay.style.backgroundImage = style;
+
+fileInput.addEventListener('change', function(event) {
+	const file = event.target.files[0];
+	const reader = new FileReader();
+
+	reader.onload = function(e) {
+		const fileURL = e.target.result;
+		// Update the background image of the imageDisplay element
+		imageDisplay.style.backgroundImage = `url('${fileURL}')`;
+		// Update the src attribute of the imageDisplayShow element
+		imageDisplayShow.src = fileURL;
+		// Update the style variable with the new background image URL
+		// Trigger a custom 'imageUploaded' event
+		const imageUploadedEvent = new Event('imageUploaded');
+		imageDisplay.dispatchEvent(imageUploadedEvent);
+	};
+
+	reader.readAsDataURL(file);
+});
+
+// Listen for the custom 'imageUploaded' event
+imageDisplay.addEventListener('imageUploaded', function(e) {
+	console.log('Image uploaded');
+	// Additional actions you want to perform when an image is uploaded
+	// For example, you can show/hide elements, perform validation, etc.
+});
+```
+
+
+
+
