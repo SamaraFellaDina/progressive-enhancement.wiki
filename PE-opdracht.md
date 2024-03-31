@@ -129,7 +129,7 @@ Ik ga ook testen op verschillende browsers, om te kijken of de data duidelijk ov
 ### 5. Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en `@supports`.
 Na het te hebben getest, viel me al op dat de kleuren niet altijd meekwamen. Dat heeft er mee te maken dat sommige browsers geen custom properties of HEX colors ondersteunen, dus heb ik hiervoor een fallback gemaakt
 
-```html
+```css
 .button button {
 justify-content: space-between;
 display: flex;	
