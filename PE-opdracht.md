@@ -130,3 +130,17 @@ Ik ga ook testen op verschillende browsers, om te kijken of de data duidelijk ov
 
 
 ## File upload met preview
+### 1. Beschrijf in eigen woorden wat dit component is
+Met dit compoment kan je bestanden importeren en uploaden. Dit kan bijvoorbeeld handig zijn als je een post wilt uploaden (denk dan bijvoorbeeld aan Youtube of Facebook.
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/8fe91f1a-c5ce-4ac2-bffc-e1e2360ff0ba)
+
+Met dit compoment kan je dus foto's (of andere bestanden) uploaden voor een bepaald gebruik.
+
+### 2. Schets het component en de interactie 
+
+
+
+
+
+
