@@ -80,6 +80,32 @@ Ik ging dus kijken via Browserstack wat er zou gebeuren met de code. Hier kan je
 #### Wat valt er op?
 De kleuren die ik op `css` heb meegegeven worden niet gerefereerd, dus daarop moet nog een `fallback` komen.
 
+```css
+li details[open] {
+	border: none;
+	background-color: green;
+	background-color: #66E5BF;
+	background-color: var(--green);			
+}
+
+li:nth-child(3n +1) details[open] {
+	background-color: green;
+	background-color: #66E5BF;
+	background-color: var(--green);			
+}
+
+li:nth-child(3n +2) details[open] {
+	background-color: purple;
+	background-color:#A675F5;
+	background-color: var(--purple);			
+}
+
+li:nth-child(3n +3) details[open] {
+	background-color: yellow;
+	background-color:#FFFC86;
+	background-color: var(--yellow);			
+}
+```
 
 
 ## Carrousel
