@@ -192,3 +192,14 @@ Zonder de toegepaste `css` ziet het er zo uit op mijn eigen browser, nu eens kij
 
 Na meerdere browsers uit te proberen kreeg ik steeds deze meldingen. Dus ga ik kijken op modernere browsers
 
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/c24d86b6-d94b-4dc8-9125-3327b334106f)
+
+Na wat uitproberen, kwam ik een browser tegen die het wel deed. Dit is een nieuwere versie van firefox
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/a3d50fd0-fa19-4ba2-a0c6-bef060b68198)
+
+Maar ik kreeg ook vaak dit soort meldingen
+
+
+
+### 5. Laag 2: Voeg CSS toe, aan de hand van MDN, CanIUse en `@supports`.
