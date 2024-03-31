@@ -188,5 +188,7 @@ Er wordt aangegeven dat verschillende onderdelen on combinatie met deze lap code
 
 Zonder de toegepaste `css` ziet het er zo uit op mijn eigen browser, nu eens kijken hoe het eruitziet op andere browsers
 
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/a54533f5-836f-4642-ae6b-0f06e3d5b821)
 
+Na meerdere browsers uit te proberen kreeg ik steeds deze meldingen. Dus ga ik kijken op modernere browsers
 
