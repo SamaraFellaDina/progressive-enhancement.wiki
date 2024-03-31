@@ -149,6 +149,15 @@ Zo zorg je ervoor dat de kleuren wel simpelweg meekomen met de uiting, ondanks d
 
 ### 6. Test deze “enhanced” versie op verschillende browsers en devices.
 
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/58263405-8ee8-414a-8b4c-b6b594a4318c)
+
+Hier gaat er iets mis, namelijk het is te small
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/396bdab5-3d3f-4cf9-bbca-91a179717305)
+
+Hier ziet alles er prima uit
+
+
 
 ## File upload met preview
 ### 1. Beschrijf in eigen woorden wat dit component is
