@@ -148,6 +148,19 @@ Maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content
 ![Untitled_Artwork 2024-03-31 09_42_44](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/fb7825f0-ae36-4e90-8294-dbec72fd32e6)
 
 
+#### Wat kan op andere browsers?
+Ik ga kijken of alle code die ik zojuist heb omschreven ook makkelijk wordt gebruikt op andere browsers.
+
+##### `<input type="file">`
+
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/48ff074d-1a7c-4e49-85fe-ef8173e09bb6)
+
+Er wordt aangegeven dat verschillende onderdelen on combinatie met deze lap code niet helemaal zou kunnen werken, alleen wordt er niet aangegeven of deze code wel goed werkt op andere browsers, dus dat gaan we dan even testen. 
+
+
+
+
+
 ### 4. Test deze HTML versie op verschillende browsers en devices.
 
 ![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/f8fd8fc9-3000-463c-ba17-ff8c28b8b8b8)
