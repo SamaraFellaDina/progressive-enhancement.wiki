@@ -150,5 +150,9 @@ Maak hiervan een breakdownschets, en codeer je HTML (gebruik de hints en content
 
 ### 4. Test deze HTML versie op verschillende browsers en devices.
 
+![image](https://github.com/SamaraFellaDina/progressive-enhancement/assets/144009778/f8fd8fc9-3000-463c-ba17-ff8c28b8b8b8)
+
+Zonder de toegepaste `css` ziet het er zo uit op mijn eigen browser, nu eens kijken hoe het eruitziet op andere browsers
+
 
 
