@@ -20,7 +20,7 @@ In deze opdracht ga ik kijken naar hoe ik Progressive enhancement toepas op mijn
 * Tabbladen
 
 # DOD
-- [ ] Je hebt minstens drie interactie componenten uitgewerkt en gedocumenteerd
-- [ ] De breakdownschetsen zijn opgenomen in je wiki
-- [ ] Bij elke schets staat een korte uitleg van de code
-- [ ] Je werk is te bekijken via GitHub Pages
+- [x] Je hebt minstens drie interactie componenten uitgewerkt en gedocumenteerd
+- [x] De breakdownschetsen zijn opgenomen in je wiki
+- [x] Bij elke schets staat een korte uitleg van de code
+- [x] Je werk is te bekijken via GitHub Pages
